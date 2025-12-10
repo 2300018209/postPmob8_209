@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "766421829636",
+    "firebase_url": "https://postpmob209-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "postpmob209",
+    "storage_bucket": "postpmob209.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:766421829636:android:7a763f6da4d106f66dcd51",
+        "android_client_info": {
+          "package_name": "com.wahyudin209.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDnf6sxvruEzdt0XhY6rtOAIgLJtRPH1Q4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:766421829636:android:3a31bd4a458441836dcd51",
+        "android_client_info": {
+          "package_name": "com.wahyudin209.postPmob"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDnf6sxvruEzdt0XhY6rtOAIgLJtRPH1Q4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
